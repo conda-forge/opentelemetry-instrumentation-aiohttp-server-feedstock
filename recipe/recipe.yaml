@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 0.67b1
+  version: "0.67b2"
 
 package:
   name: opentelemetry-instrumentation-aiohttp-server
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/o/opentelemetry-instrumentation-aiohttp-server/opentelemetry_instrumentation_aiohttp_server-${{ version }}.tar.gz
-  sha256: c60354afc3002e9c04ad8083581022f58c112baaff6e7b82cbd4ecd9bdb7e7d0
+  sha256: d4bf9faf4cdcccd5a64c36d3aff1a6c644966e18bd8e201a7ff9dde3d0debf34
 
 build:
   number: 0
